@@ -17,9 +17,9 @@ jobs:
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - name: Checkout Codebase
-        uses: actions/checkout@v2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Build and Push Docker Image to Dockerhub
-        uses: docker/build-push-action@v1
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           dockerfile: sql-delta-import/Dockerfile
           repository: razorpay/sqoop-on-spark
@@ -43,4 +43,4 @@ jobs:
           SLACK_USERNAME: Github Actions
           SLACK_CHANNEL: tech_analytics_alerts
           SLACK_ICON: https://avatars3.githubusercontent.com/u/9919?s=40&v=4
-        uses: rtCamp/action-slack-notify@v2.0.2
+        uses: rtCamp/action-slack-notify@06cc13f74fa8d4d2296c09455d91e9453e4025f4 # v2.4.1
